@@ -1,0 +1,1159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="29" total="46" passed="8" failed="5" skipped="4">
+  <reporter-output>
+    <line>
+      <![CDATA[BrowserSetup Done]]>
+    </line>
+    <line>
+      <![CDATA[Login Done]]>
+    </line>
+    <line>
+      <![CDATA[BrowserSetup Done]]>
+    </line>
+    <line>
+      <![CDATA[Login Done]]>
+    </line>
+    <line>
+      <![CDATA[BrowserSetup Done]]>
+    </line>
+    <line>
+      <![CDATA[Login Done]]>
+    </line>
+    <line>
+      <![CDATA[product ordered sucessfully]]>
+    </line>
+    <line>
+      <![CDATA[Logout Done]]>
+    </line>
+    <line>
+      <![CDATA[BrowserTerminate]]>
+    </line>
+    <line>
+      <![CDATA[BrowserSetup Done]]>
+    </line>
+    <line>
+      <![CDATA[Login Done]]>
+    </line>
+    <line>
+      <![CDATA[product ordered successful]]>
+    </line>
+    <line>
+      <![CDATA[Logout Done]]>
+    </line>
+    <line>
+      <![CDATA[Login Done]]>
+    </line>
+    <line>
+      <![CDATA[updateproduct]]>
+    </line>
+    <line>
+      <![CDATA[Logout Done]]>
+    </line>
+    <line>
+      <![CDATA[Login Done]]>
+    </line>
+    <line>
+      <![CDATA[deleteproduct]]>
+    </line>
+    <line>
+      <![CDATA[Logout Done]]>
+    </line>
+    <line>
+      <![CDATA[BrowserTerminate]]>
+    </line>
+    <line>
+      <![CDATA[BrowserSetup Done]]>
+    </line>
+    <line>
+      <![CDATA[Login Done]]>
+    </line>
+    <line>
+      <![CDATA[Logout Done]]>
+    </line>
+    <line>
+      <![CDATA[BrowserTerminate]]>
+    </line>
+    <line>
+      <![CDATA[BrowserSetup Done]]>
+    </line>
+    <line>
+      <![CDATA[Login Done]]>
+    </line>
+    <line>
+      <![CDATA[Logout Done]]>
+    </line>
+    <line>
+      <![CDATA[BrowserTerminate]]>
+    </line>
+    <line>
+      <![CDATA[BrowserSetup Done]]>
+    </line>
+    <line>
+      <![CDATA[Login Done]]>
+    </line>
+    <line>
+      <![CDATA[Logout Done]]>
+    </line>
+    <line>
+      <![CDATA[BrowserTerminate]]>
+    </line>
+    <line>
+      <![CDATA[BrowserSetup Done]]>
+    </line>
+    <line>
+      <![CDATA[Login Done]]>
+    </line>
+    <line>
+      <![CDATA[Logout Done]]>
+    </line>
+    <line>
+      <![CDATA[BrowserTerminate]]>
+    </line>
+    <line>
+      <![CDATA[BrowserSetup Done]]>
+    </line>
+    <line>
+      <![CDATA[Login Done]]>
+    </line>
+    <line>
+      <![CDATA[Product ordered successfully]]>
+    </line>
+    <line>
+      <![CDATA[Logout Done]]>
+    </line>
+    <line>
+      <![CDATA[Login Done]]>
+    </line>
+    <line>
+      <![CDATA[updateProduct]]>
+    </line>
+    <line>
+      <![CDATA[Logout Done]]>
+    </line>
+    <line>
+      <![CDATA[Login Done]]>
+    </line>
+    <line>
+      <![CDATA[deleteProduct]]>
+    </line>
+    <line>
+      <![CDATA[Logout Done]]>
+    </line>
+    <line>
+      <![CDATA[BrowserTerminate]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-07-10T11:31:35 IST" name="Suite" finished-at="2025-07-10T11:34:54 IST" duration-ms="198801">
+    <groups>
+      <group name="FT">
+        <method signature="RangiSumadhar_09.Place_Order()[pri:0, instance:DWS_Assignment.RangiSumadhar_09@131ef10]" name="Place_Order" class="DWS_Assignment.RangiSumadhar_09"/>
+        <method signature="Venkatesh_15.Task1()[pri:0, instance:DWS_Assignment.Venkatesh_15@2df3b89c]" name="Task1" class="DWS_Assignment.Venkatesh_15"/>
+        <method signature="Akhil_01.addproduct()[pri:1, instance:DWS_Assignment.Akhil_01@d35dea7]" name="addproduct" class="DWS_Assignment.Akhil_01"/>
+        <method signature="Manohar_03.addProduct()[pri:1, instance:DWS_Assignment.Manohar_03@70325e14]" name="addProduct" class="DWS_Assignment.Manohar_03"/>
+        <method signature="Manohar_03.updateProduct()[pri:1, instance:DWS_Assignment.Manohar_03@70325e14]" name="updateProduct" class="DWS_Assignment.Manohar_03"/>
+        <method signature="Pooja_17.Addproduct()[pri:1, instance:DWS_Assignment.Pooja_17@7bedc48a]" name="Addproduct" class="DWS_Assignment.Pooja_17"/>
+        <method signature="Sravanthi_11.Addproduct()[pri:1, instance:DWS_Assignment.Sravanthi_11@24313fcc]" name="Addproduct" class="DWS_Assignment.Sravanthi_11"/>
+        <method signature="Akhil_01.updateproduct()[pri:2, instance:DWS_Assignment.Akhil_01@d35dea7]" name="updateproduct" class="DWS_Assignment.Akhil_01"/>
+        <method signature="Manohar_03.deleteProduct()[pri:2, instance:DWS_Assignment.Manohar_03@70325e14]" name="deleteProduct" class="DWS_Assignment.Manohar_03"/>
+        <method signature="Pooja_17.Updateproduct()[pri:2, instance:DWS_Assignment.Pooja_17@7bedc48a]" name="Updateproduct" class="DWS_Assignment.Pooja_17"/>
+        <method signature="Sravanthi_11.Updateproduct()[pri:2, instance:DWS_Assignment.Sravanthi_11@24313fcc]" name="Updateproduct" class="DWS_Assignment.Sravanthi_11"/>
+        <method signature="Akhil_01.deleteproduct()[pri:3, instance:DWS_Assignment.Akhil_01@d35dea7]" name="deleteproduct" class="DWS_Assignment.Akhil_01"/>
+        <method signature="Pooja_17.Deleteproduct()[pri:3, instance:DWS_Assignment.Pooja_17@7bedc48a]" name="Deleteproduct" class="DWS_Assignment.Pooja_17"/>
+        <method signature="Sravanthi_11.Deleteproduct()[pri:3, instance:DWS_Assignment.Sravanthi_11@24313fcc]" name="Deleteproduct" class="DWS_Assignment.Sravanthi_11"/>
+        <method signature="Sudarshan_13.orderProduct()[pri:0, instance:DWS_Assignment.Sudarshan_13@510f3d34]" name="orderProduct" class="DWS_Assignment.Sudarshan_13"/>
+        <method signature="Nikhil_05.Addproduct()[pri:1, instance:DWS_Assignment.Nikhil_05@247bddad]" name="Addproduct" class="DWS_Assignment.Nikhil_05"/>
+        <method signature="Pranitha_07.Addproduct()[pri:1, instance:DWS_Assignment.Pranitha_07@544fa968]" name="Addproduct" class="DWS_Assignment.Pranitha_07"/>
+      </group> <!-- FT -->
+    </groups>
+    <test started-at="2025-07-10T11:31:35 IST" name="Test" finished-at="2025-07-10T11:34:54 IST" duration-ms="198801">
+      <class name="DWS_Assignment.Sravanthi_11">
+        <test-method is-config="true" signature="BrowserSetup(java.lang.String)[pri:0, instance:DWS_Assignment.Sravanthi_11@24313fcc]" started-at="2025-07-10T11:33:17 IST" name="BrowserSetup" finished-at="2025-07-10T11:33:22 IST" duration-ms="5128" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[BrowserSetup Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- BrowserSetup -->
+        <test-method is-config="true" signature="Login()[pri:0, instance:DWS_Assignment.Sravanthi_11@24313fcc]" started-at="2025-07-10T11:33:22 IST" name="Login" finished-at="2025-07-10T11:33:25 IST" duration-ms="3427" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Login Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="Addproduct()[pri:1, instance:DWS_Assignment.Sravanthi_11@24313fcc]" started-at="2025-07-10T11:33:25 IST" name="Addproduct" finished-at="2025-07-10T11:33:40 IST" duration-ms="15213" status="FAIL">
+          <exception class="org.openqa.selenium.ElementClickInterceptedException">
+            <message>
+              <![CDATA[element click intercepted: Element <input type="button" class="button-1 payment-method-next-step-button" onclick="PaymentMethod.save()" value="Continue"> is not clickable at point (285, 570). Other element would receive the click: <div class="buttons" id="payment-method-buttons-container">...</div>
+  (Session info: chrome=137.0.7151.122)
+Build info: version: '4.32.0', revision: 'd17c8aa950'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [67075ed8b0dd94b974aaf3c5832af52e, clickElement {id=f.50D728D9571745001EA75D3E133B3B04.d.7BDC37250B7F9269071EDC7B9E384A11.e.313}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 137.0.7151.122, chrome: {chromedriverVersion: 137.0.7151.119 (e0ac9d12dff..., userDataDir: C:\Users\srava\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58210}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58210/devtoo..., se:cdpVersion: 137.0.7151.122, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (67075ed8b0dd94b974aaf3c5832af52e)] -> xpath: //input[@onclick='PaymentMethod.save()']]
+Session ID: 67075ed8b0dd94b974aaf3c5832af52e]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <input type="button" class="button-1 payment-method-next-step-button" onclick="PaymentMethod.save()" value="Continue"> is not clickable at point (285, 570). Other element would receive the click: <div class="buttons" id="payment-method-buttons-container">...</div>
+  (Session info: chrome=137.0.7151.122)
+Build info: version: '4.32.0', revision: 'd17c8aa950'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [67075ed8b0dd94b974aaf3c5832af52e, clickElement {id=f.50D728D9571745001EA75D3E133B3B04.d.7BDC37250B7F9269071EDC7B9E384A11.e.313}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 137.0.7151.122, chrome: {chromedriverVersion: 137.0.7151.119 (e0ac9d12dff..., userDataDir: C:\Users\srava\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58210}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58210/devtoo..., se:cdpVersion: 137.0.7151.122, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (67075ed8b0dd94b974aaf3c5832af52e)] -> xpath: //input[@onclick='PaymentMethod.save()']]
+Session ID: 67075ed8b0dd94b974aaf3c5832af52e
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+at DWS_Assignment.Sravanthi_11.Addproduct(Sravanthi_11.java:159)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.ElementClickInterceptedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Addproduct -->
+        <test-method is-config="true" signature="Logout()[pri:0, instance:DWS_Assignment.Sravanthi_11@24313fcc]" started-at="2025-07-10T11:33:40 IST" name="Logout" finished-at="2025-07-10T11:33:42 IST" duration-ms="1991" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logout Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method signature="Updateproduct()[pri:2, instance:DWS_Assignment.Sravanthi_11@24313fcc]" started-at="2025-07-10T11:33:42 IST" name="Updateproduct" finished-at="2025-07-10T11:33:42 IST" depends-on-methods="DWS_Assignment.Sravanthi_11.Addproduct" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method DWS_Assignment.Sravanthi_11.Updateproduct() on instance DWS_Assignment.Sravanthi_11@24313fcc depends on not successfully finished methods 
+[DWS_Assignment.Sravanthi_11.Addproduct() on instance DWS_Assignment.Sravanthi_11@24313fcc]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method DWS_Assignment.Sravanthi_11.Updateproduct() on instance DWS_Assignment.Sravanthi_11@24313fcc depends on not successfully finished methods 
+[DWS_Assignment.Sravanthi_11.Addproduct() on instance DWS_Assignment.Sravanthi_11@24313fcc]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Updateproduct -->
+        <test-method signature="Deleteproduct()[pri:3, instance:DWS_Assignment.Sravanthi_11@24313fcc]" started-at="2025-07-10T11:33:42 IST" name="Deleteproduct" finished-at="2025-07-10T11:33:42 IST" depends-on-methods="DWS_Assignment.Sravanthi_11.Addproduct" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method DWS_Assignment.Sravanthi_11.Deleteproduct() on instance DWS_Assignment.Sravanthi_11@24313fcc depends on not successfully finished methods 
+[DWS_Assignment.Sravanthi_11.Addproduct() on instance DWS_Assignment.Sravanthi_11@24313fcc]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method DWS_Assignment.Sravanthi_11.Deleteproduct() on instance DWS_Assignment.Sravanthi_11@24313fcc depends on not successfully finished methods 
+[DWS_Assignment.Sravanthi_11.Addproduct() on instance DWS_Assignment.Sravanthi_11@24313fcc]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Deleteproduct -->
+        <test-method is-config="true" signature="BrowserTerminate()[pri:0, instance:DWS_Assignment.Sravanthi_11@24313fcc]" started-at="2025-07-10T11:33:42 IST" name="BrowserTerminate" finished-at="2025-07-10T11:33:43 IST" duration-ms="290" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[BrowserTerminate]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- BrowserTerminate -->
+      </class> <!-- DWS_Assignment.Sravanthi_11 -->
+      <class name="DWS_Assignment.Pranitha_07">
+        <test-method is-config="true" signature="BrowserSetup(java.lang.String)[pri:0, instance:DWS_Assignment.Pranitha_07@544fa968]" started-at="2025-07-10T11:31:55 IST" name="BrowserSetup" finished-at="2025-07-10T11:32:00 IST" duration-ms="5256" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[BrowserSetup Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- BrowserSetup -->
+        <test-method is-config="true" signature="Login()[pri:0, instance:DWS_Assignment.Pranitha_07@544fa968]" started-at="2025-07-10T11:32:00 IST" name="Login" finished-at="2025-07-10T11:32:03 IST" duration-ms="2962" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Login Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="Addproduct()[pri:1, instance:DWS_Assignment.Pranitha_07@544fa968]" started-at="2025-07-10T11:32:03 IST" name="Addproduct" finished-at="2025-07-10T11:32:08 IST" duration-ms="5347" status="FAIL">
+          <exception class="org.openqa.selenium.ElementClickInterceptedException">
+            <message>
+              <![CDATA[element click intercepted: Element <a href="/cart" class="ico-cart">...</a> is not clickable at point (1009, 9). Other element would receive the click: <div id="bar-notification" class="bar-notification success" style="display: block;">...</div>
+  (Session info: chrome=137.0.7151.122)
+Build info: version: '4.32.0', revision: 'd17c8aa950'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [23833674383bf70beecdb5267450b56c, clickElement {id=f.7F3CC65EEB0573EA14EDC3EEF2728BE0.d.95226E79F90858DCABB97F35E7823B0C.e.212}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 137.0.7151.122, chrome: {chromedriverVersion: 137.0.7151.119 (e0ac9d12dff..., userDataDir: C:\Users\srava\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57984}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57984/devtoo..., se:cdpVersion: 137.0.7151.122, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (23833674383bf70beecdb5267450b56c)] -> partial link text: Shopping cart]
+Session ID: 23833674383bf70beecdb5267450b56c]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <a href="/cart" class="ico-cart">...</a> is not clickable at point (1009, 9). Other element would receive the click: <div id="bar-notification" class="bar-notification success" style="display: block;">...</div>
+  (Session info: chrome=137.0.7151.122)
+Build info: version: '4.32.0', revision: 'd17c8aa950'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [23833674383bf70beecdb5267450b56c, clickElement {id=f.7F3CC65EEB0573EA14EDC3EEF2728BE0.d.95226E79F90858DCABB97F35E7823B0C.e.212}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 137.0.7151.122, chrome: {chromedriverVersion: 137.0.7151.119 (e0ac9d12dff..., userDataDir: C:\Users\srava\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57984}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57984/devtoo..., se:cdpVersion: 137.0.7151.122, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (23833674383bf70beecdb5267450b56c)] -> partial link text: Shopping cart]
+Session ID: 23833674383bf70beecdb5267450b56c
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+at DWS_Assignment.Pranitha_07.Addproduct(Pranitha_07.java:89)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.ElementClickInterceptedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Addproduct -->
+        <test-method is-config="true" signature="Logout()[pri:0, instance:DWS_Assignment.Pranitha_07@544fa968]" started-at="2025-07-10T11:32:08 IST" name="Logout" finished-at="2025-07-10T11:32:09 IST" duration-ms="1200" status="FAIL">
+          <exception class="org.openqa.selenium.ElementClickInterceptedException">
+            <message>
+              <![CDATA[element click intercepted: Element <a href="/logout" class="ico-logout">...</a> is not clickable at point (922, 9). Other element would receive the click: <div id="bar-notification" class="bar-notification success" style="display: block;">...</div>
+  (Session info: chrome=137.0.7151.122)
+Build info: version: '4.32.0', revision: 'd17c8aa950'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [23833674383bf70beecdb5267450b56c, clickElement {id=f.7F3CC65EEB0573EA14EDC3EEF2728BE0.d.95226E79F90858DCABB97F35E7823B0C.e.215}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 137.0.7151.122, chrome: {chromedriverVersion: 137.0.7151.119 (e0ac9d12dff..., userDataDir: C:\Users\srava\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57984}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57984/devtoo..., se:cdpVersion: 137.0.7151.122, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (23833674383bf70beecdb5267450b56c)] -> partial link text: Log out]
+Session ID: 23833674383bf70beecdb5267450b56c]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <a href="/logout" class="ico-logout">...</a> is not clickable at point (922, 9). Other element would receive the click: <div id="bar-notification" class="bar-notification success" style="display: block;">...</div>
+  (Session info: chrome=137.0.7151.122)
+Build info: version: '4.32.0', revision: 'd17c8aa950'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [23833674383bf70beecdb5267450b56c, clickElement {id=f.7F3CC65EEB0573EA14EDC3EEF2728BE0.d.95226E79F90858DCABB97F35E7823B0C.e.215}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 137.0.7151.122, chrome: {chromedriverVersion: 137.0.7151.119 (e0ac9d12dff..., userDataDir: C:\Users\srava\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57984}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57984/devtoo..., se:cdpVersion: 137.0.7151.122, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (23833674383bf70beecdb5267450b56c)] -> partial link text: Log out]
+Session ID: 23833674383bf70beecdb5267450b56c
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+at DWS_Assignment.BaseConfig.Logout(BaseConfig.java:100)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+at org.testng.internal.invokers.TestInvoker.runAfterConfigurations(TestInvoker.java:805)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:781)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.ElementClickInterceptedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method is-config="true" signature="BrowserTerminate()[pri:0, instance:DWS_Assignment.Pranitha_07@544fa968]" started-at="2025-07-10T11:32:09 IST" name="BrowserTerminate" finished-at="2025-07-10T11:32:09 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BrowserTerminate -->
+      </class> <!-- DWS_Assignment.Pranitha_07 -->
+      <class name="DWS_Assignment.Akhil_01">
+        <test-method is-config="true" signature="BrowserSetup(java.lang.String)[pri:0, instance:DWS_Assignment.Akhil_01@d35dea7]" started-at="2025-07-10T11:32:38 IST" name="BrowserSetup" finished-at="2025-07-10T11:32:43 IST" duration-ms="5071" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[BrowserSetup Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- BrowserSetup -->
+        <test-method is-config="true" signature="Login()[pri:0, instance:DWS_Assignment.Akhil_01@d35dea7]" started-at="2025-07-10T11:32:43 IST" name="Login" finished-at="2025-07-10T11:32:46 IST" duration-ms="3296" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Login Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="addproduct()[pri:1, instance:DWS_Assignment.Akhil_01@d35dea7]" started-at="2025-07-10T11:32:46 IST" name="addproduct" finished-at="2025-07-10T11:33:06 IST" duration-ms="19674" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[product ordered successful]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- addproduct -->
+        <test-method is-config="true" signature="Logout()[pri:0, instance:DWS_Assignment.Akhil_01@d35dea7]" started-at="2025-07-10T11:33:06 IST" name="Logout" finished-at="2025-07-10T11:33:07 IST" duration-ms="1813" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logout Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method is-config="true" signature="Login()[pri:0, instance:DWS_Assignment.Akhil_01@d35dea7]" started-at="2025-07-10T11:33:07 IST" name="Login" finished-at="2025-07-10T11:33:10 IST" duration-ms="2999" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Login Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="updateproduct()[pri:2, instance:DWS_Assignment.Akhil_01@d35dea7]" started-at="2025-07-10T11:33:10 IST" name="updateproduct" finished-at="2025-07-10T11:33:10 IST" depends-on-methods="DWS_Assignment.Akhil_01.addproduct" duration-ms="0" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[updateproduct]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- updateproduct -->
+        <test-method is-config="true" signature="Logout()[pri:0, instance:DWS_Assignment.Akhil_01@d35dea7]" started-at="2025-07-10T11:33:10 IST" name="Logout" finished-at="2025-07-10T11:33:12 IST" duration-ms="1328" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logout Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method is-config="true" signature="Login()[pri:0, instance:DWS_Assignment.Akhil_01@d35dea7]" started-at="2025-07-10T11:33:12 IST" name="Login" finished-at="2025-07-10T11:33:15 IST" duration-ms="3246" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Login Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="deleteproduct()[pri:3, instance:DWS_Assignment.Akhil_01@d35dea7]" started-at="2025-07-10T11:33:15 IST" name="deleteproduct" finished-at="2025-07-10T11:33:15 IST" depends-on-methods="DWS_Assignment.Akhil_01.addproduct" duration-ms="9" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[deleteproduct]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- deleteproduct -->
+        <test-method is-config="true" signature="Logout()[pri:0, instance:DWS_Assignment.Akhil_01@d35dea7]" started-at="2025-07-10T11:33:15 IST" name="Logout" finished-at="2025-07-10T11:33:16 IST" duration-ms="1181" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logout Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method is-config="true" signature="BrowserTerminate()[pri:0, instance:DWS_Assignment.Akhil_01@d35dea7]" started-at="2025-07-10T11:33:16 IST" name="BrowserTerminate" finished-at="2025-07-10T11:33:17 IST" duration-ms="321" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[BrowserTerminate]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- BrowserTerminate -->
+      </class> <!-- DWS_Assignment.Akhil_01 -->
+      <class name="DWS_Assignment.Nikhil_05">
+        <test-method is-config="true" signature="BrowserSetup(java.lang.String)[pri:0, instance:DWS_Assignment.Nikhil_05@247bddad]" started-at="2025-07-10T11:32:09 IST" name="BrowserSetup" finished-at="2025-07-10T11:32:15 IST" duration-ms="5887" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[BrowserSetup Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- BrowserSetup -->
+        <test-method is-config="true" signature="Login()[pri:0, instance:DWS_Assignment.Nikhil_05@247bddad]" started-at="2025-07-10T11:32:15 IST" name="Login" finished-at="2025-07-10T11:32:18 IST" duration-ms="3062" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Login Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="Addproduct()[pri:1, instance:DWS_Assignment.Nikhil_05@247bddad]" started-at="2025-07-10T11:32:18 IST" name="Addproduct" finished-at="2025-07-10T11:32:36 IST" duration-ms="17466" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[product ordered sucessfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Addproduct -->
+        <test-method is-config="true" signature="Logout()[pri:0, instance:DWS_Assignment.Nikhil_05@247bddad]" started-at="2025-07-10T11:32:36 IST" name="Logout" finished-at="2025-07-10T11:32:37 IST" duration-ms="1280" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logout Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method is-config="true" signature="BrowserTerminate()[pri:0, instance:DWS_Assignment.Nikhil_05@247bddad]" started-at="2025-07-10T11:32:37 IST" name="BrowserTerminate" finished-at="2025-07-10T11:32:38 IST" duration-ms="391" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[BrowserTerminate]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- BrowserTerminate -->
+      </class> <!-- DWS_Assignment.Nikhil_05 -->
+      <class name="DWS_Assignment.Sudarshan_13">
+        <test-method is-config="true" signature="BrowserSetup(java.lang.String)[pri:0, instance:DWS_Assignment.Sudarshan_13@510f3d34]" started-at="2025-07-10T11:31:35 IST" name="BrowserSetup" finished-at="2025-07-10T11:31:45 IST" duration-ms="9802" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[BrowserSetup Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- BrowserSetup -->
+        <test-method is-config="true" signature="Login()[pri:0, instance:DWS_Assignment.Sudarshan_13@510f3d34]" started-at="2025-07-10T11:31:45 IST" name="Login" finished-at="2025-07-10T11:31:47 IST" duration-ms="2640" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Login Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="orderProduct()[pri:0, instance:DWS_Assignment.Sudarshan_13@510f3d34]" started-at="2025-07-10T11:31:47 IST" name="orderProduct" finished-at="2025-07-10T11:31:53 IST" duration-ms="6093" status="FAIL">
+          <exception class="org.openqa.selenium.ElementClickInterceptedException">
+            <message>
+              <![CDATA[element click intercepted: Element <a href="/cart" class="ico-cart">...</a> is not clickable at point (1009, 9). Other element would receive the click: <div id="bar-notification" class="bar-notification success" style="display: block;">...</div>
+  (Session info: chrome=137.0.7151.122)
+Build info: version: '4.32.0', revision: 'd17c8aa950'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [d98d5d4c3a0187f27f4c7be129c1008a, clickElement {id=f.9F62AF68AE0BA7789D04C9728FC66F9D.d.EE6C28EFF4856FBD9C5F2F9A98C2B7AB.e.203}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 137.0.7151.122, chrome: {chromedriverVersion: 137.0.7151.119 (e0ac9d12dff..., userDataDir: C:\Users\srava\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57922}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57922/devtoo..., se:cdpVersion: 137.0.7151.122, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (d98d5d4c3a0187f27f4c7be129c1008a)] -> partial link text: Shopping cart]
+Session ID: d98d5d4c3a0187f27f4c7be129c1008a]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <a href="/cart" class="ico-cart">...</a> is not clickable at point (1009, 9). Other element would receive the click: <div id="bar-notification" class="bar-notification success" style="display: block;">...</div>
+  (Session info: chrome=137.0.7151.122)
+Build info: version: '4.32.0', revision: 'd17c8aa950'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [d98d5d4c3a0187f27f4c7be129c1008a, clickElement {id=f.9F62AF68AE0BA7789D04C9728FC66F9D.d.EE6C28EFF4856FBD9C5F2F9A98C2B7AB.e.203}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 137.0.7151.122, chrome: {chromedriverVersion: 137.0.7151.119 (e0ac9d12dff..., userDataDir: C:\Users\srava\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57922}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57922/devtoo..., se:cdpVersion: 137.0.7151.122, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (d98d5d4c3a0187f27f4c7be129c1008a)] -> partial link text: Shopping cart]
+Session ID: d98d5d4c3a0187f27f4c7be129c1008a
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+at DWS_Assignment.Sudarshan_13.orderProduct(Sudarshan_13.java:83)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.ElementClickInterceptedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- orderProduct -->
+        <test-method is-config="true" signature="Logout()[pri:0, instance:DWS_Assignment.Sudarshan_13@510f3d34]" started-at="2025-07-10T11:31:53 IST" name="Logout" finished-at="2025-07-10T11:31:55 IST" duration-ms="1211" status="FAIL">
+          <exception class="org.openqa.selenium.ElementClickInterceptedException">
+            <message>
+              <![CDATA[element click intercepted: Element <a href="/logout" class="ico-logout">...</a> is not clickable at point (922, 9). Other element would receive the click: <div id="bar-notification" class="bar-notification success" style="display: block;">...</div>
+  (Session info: chrome=137.0.7151.122)
+Build info: version: '4.32.0', revision: 'd17c8aa950'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [d98d5d4c3a0187f27f4c7be129c1008a, clickElement {id=f.9F62AF68AE0BA7789D04C9728FC66F9D.d.EE6C28EFF4856FBD9C5F2F9A98C2B7AB.e.206}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 137.0.7151.122, chrome: {chromedriverVersion: 137.0.7151.119 (e0ac9d12dff..., userDataDir: C:\Users\srava\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57922}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57922/devtoo..., se:cdpVersion: 137.0.7151.122, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (d98d5d4c3a0187f27f4c7be129c1008a)] -> partial link text: Log out]
+Session ID: d98d5d4c3a0187f27f4c7be129c1008a]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <a href="/logout" class="ico-logout">...</a> is not clickable at point (922, 9). Other element would receive the click: <div id="bar-notification" class="bar-notification success" style="display: block;">...</div>
+  (Session info: chrome=137.0.7151.122)
+Build info: version: '4.32.0', revision: 'd17c8aa950'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [d98d5d4c3a0187f27f4c7be129c1008a, clickElement {id=f.9F62AF68AE0BA7789D04C9728FC66F9D.d.EE6C28EFF4856FBD9C5F2F9A98C2B7AB.e.206}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 137.0.7151.122, chrome: {chromedriverVersion: 137.0.7151.119 (e0ac9d12dff..., userDataDir: C:\Users\srava\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57922}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57922/devtoo..., se:cdpVersion: 137.0.7151.122, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (d98d5d4c3a0187f27f4c7be129c1008a)] -> partial link text: Log out]
+Session ID: d98d5d4c3a0187f27f4c7be129c1008a
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+at DWS_Assignment.BaseConfig.Logout(BaseConfig.java:100)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+at org.testng.internal.invokers.TestInvoker.runAfterConfigurations(TestInvoker.java:805)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:781)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.ElementClickInterceptedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method is-config="true" signature="BrowserTerminate()[pri:0, instance:DWS_Assignment.Sudarshan_13@510f3d34]" started-at="2025-07-10T11:31:55 IST" name="BrowserTerminate" finished-at="2025-07-10T11:31:55 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BrowserTerminate -->
+      </class> <!-- DWS_Assignment.Sudarshan_13 -->
+      <class name="DWS_Assignment.Venkatesh_15">
+        <test-method is-config="true" signature="BrowserSetup(java.lang.String)[pri:0, instance:DWS_Assignment.Venkatesh_15@2df3b89c]" started-at="2025-07-10T11:34:04 IST" name="BrowserSetup" finished-at="2025-07-10T11:34:10 IST" duration-ms="5693" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[BrowserSetup Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- BrowserSetup -->
+        <test-method is-config="true" signature="Login()[pri:0, instance:DWS_Assignment.Venkatesh_15@2df3b89c]" started-at="2025-07-10T11:34:10 IST" name="Login" finished-at="2025-07-10T11:34:13 IST" duration-ms="3317" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Login Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="Task1()[pri:0, instance:DWS_Assignment.Venkatesh_15@2df3b89c]" started-at="2025-07-10T11:34:13 IST" name="Task1" finished-at="2025-07-10T11:34:13 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Task1 -->
+        <test-method is-config="true" signature="Logout()[pri:0, instance:DWS_Assignment.Venkatesh_15@2df3b89c]" started-at="2025-07-10T11:34:13 IST" name="Logout" finished-at="2025-07-10T11:34:15 IST" duration-ms="1356" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logout Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method is-config="true" signature="BrowserTerminate()[pri:0, instance:DWS_Assignment.Venkatesh_15@2df3b89c]" started-at="2025-07-10T11:34:15 IST" name="BrowserTerminate" finished-at="2025-07-10T11:34:15 IST" duration-ms="243" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[BrowserTerminate]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- BrowserTerminate -->
+      </class> <!-- DWS_Assignment.Venkatesh_15 -->
+      <class name="DWS_Assignment.RangiSumadhar_09">
+        <test-method is-config="true" signature="BrowserSetup(java.lang.String)[pri:0, instance:DWS_Assignment.RangiSumadhar_09@131ef10]" started-at="2025-07-10T11:33:54 IST" name="BrowserSetup" finished-at="2025-07-10T11:34:00 IST" duration-ms="5801" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[BrowserSetup Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- BrowserSetup -->
+        <test-method is-config="true" signature="Login()[pri:0, instance:DWS_Assignment.RangiSumadhar_09@131ef10]" started-at="2025-07-10T11:34:00 IST" name="Login" finished-at="2025-07-10T11:34:03 IST" duration-ms="2932" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Login Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="Place_Order()[pri:0, instance:DWS_Assignment.RangiSumadhar_09@131ef10]" started-at="2025-07-10T11:34:03 IST" name="Place_Order" finished-at="2025-07-10T11:34:03 IST" duration-ms="54" status="FAIL">
+          <exception class="java.lang.NullPointerException">
+            <message>
+              <![CDATA[Cannot invoke "org.testng.asserts.SoftAssert.assertTrue(boolean)" because "this.soft" is null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "org.testng.asserts.SoftAssert.assertTrue(boolean)" because "this.soft" is null
+at DWS_Assignment.RangiSumadhar_09.Place_Order(RangiSumadhar_09.java:27)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NullPointerException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Place_Order -->
+        <test-method is-config="true" signature="Logout()[pri:0, instance:DWS_Assignment.RangiSumadhar_09@131ef10]" started-at="2025-07-10T11:34:03 IST" name="Logout" finished-at="2025-07-10T11:34:04 IST" duration-ms="1308" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logout Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method is-config="true" signature="BrowserTerminate()[pri:0, instance:DWS_Assignment.RangiSumadhar_09@131ef10]" started-at="2025-07-10T11:34:04 IST" name="BrowserTerminate" finished-at="2025-07-10T11:34:04 IST" duration-ms="243" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[BrowserTerminate]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- BrowserTerminate -->
+      </class> <!-- DWS_Assignment.RangiSumadhar_09 -->
+      <class name="DWS_Assignment.Pooja_17">
+        <test-method is-config="true" signature="BrowserSetup(java.lang.String)[pri:0, instance:DWS_Assignment.Pooja_17@7bedc48a]" started-at="2025-07-10T11:33:43 IST" name="BrowserSetup" finished-at="2025-07-10T11:33:49 IST" duration-ms="6221" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[BrowserSetup Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- BrowserSetup -->
+        <test-method is-config="true" signature="Login()[pri:0, instance:DWS_Assignment.Pooja_17@7bedc48a]" started-at="2025-07-10T11:33:49 IST" name="Login" finished-at="2025-07-10T11:33:52 IST" duration-ms="3260" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Login Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="Addproduct()[pri:1, instance:DWS_Assignment.Pooja_17@7bedc48a]" started-at="2025-07-10T11:33:52 IST" name="Addproduct" finished-at="2025-07-10T11:33:52 IST" duration-ms="4" status="FAIL">
+          <exception class="java.lang.NullPointerException">
+            <message>
+              <![CDATA[Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+at DWS_Assignment.Pooja_17.Addproduct(Pooja_17.java:30)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NullPointerException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Addproduct -->
+        <test-method is-config="true" signature="Logout()[pri:0, instance:DWS_Assignment.Pooja_17@7bedc48a]" started-at="2025-07-10T11:33:52 IST" name="Logout" finished-at="2025-07-10T11:33:54 IST" duration-ms="1425" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logout Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method signature="Updateproduct()[pri:2, instance:DWS_Assignment.Pooja_17@7bedc48a]" started-at="2025-07-10T11:33:54 IST" name="Updateproduct" finished-at="2025-07-10T11:33:54 IST" depends-on-methods="DWS_Assignment.Pooja_17.Addproduct" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method DWS_Assignment.Pooja_17.Updateproduct() on instance DWS_Assignment.Pooja_17@7bedc48a depends on not successfully finished methods 
+[DWS_Assignment.Pooja_17.Addproduct() on instance DWS_Assignment.Pooja_17@7bedc48a]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method DWS_Assignment.Pooja_17.Updateproduct() on instance DWS_Assignment.Pooja_17@7bedc48a depends on not successfully finished methods 
+[DWS_Assignment.Pooja_17.Addproduct() on instance DWS_Assignment.Pooja_17@7bedc48a]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Updateproduct -->
+        <test-method signature="Deleteproduct()[pri:3, instance:DWS_Assignment.Pooja_17@7bedc48a]" started-at="2025-07-10T11:33:54 IST" name="Deleteproduct" finished-at="2025-07-10T11:33:54 IST" depends-on-methods="DWS_Assignment.Pooja_17.Addproduct" duration-ms="3" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method DWS_Assignment.Pooja_17.Deleteproduct() on instance DWS_Assignment.Pooja_17@7bedc48a depends on not successfully finished methods 
+[DWS_Assignment.Pooja_17.Addproduct() on instance DWS_Assignment.Pooja_17@7bedc48a]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method DWS_Assignment.Pooja_17.Deleteproduct() on instance DWS_Assignment.Pooja_17@7bedc48a depends on not successfully finished methods 
+[DWS_Assignment.Pooja_17.Addproduct() on instance DWS_Assignment.Pooja_17@7bedc48a]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Deleteproduct -->
+        <test-method is-config="true" signature="BrowserTerminate()[pri:0, instance:DWS_Assignment.Pooja_17@7bedc48a]" started-at="2025-07-10T11:33:54 IST" name="BrowserTerminate" finished-at="2025-07-10T11:33:54 IST" duration-ms="278" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[BrowserTerminate]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- BrowserTerminate -->
+      </class> <!-- DWS_Assignment.Pooja_17 -->
+      <class name="DWS_Assignment.Manohar_03">
+        <test-method is-config="true" signature="BrowserSetup(java.lang.String)[pri:0, instance:DWS_Assignment.Manohar_03@70325e14]" started-at="2025-07-10T11:34:15 IST" name="BrowserSetup" finished-at="2025-07-10T11:34:20 IST" duration-ms="5533" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[BrowserSetup Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- BrowserSetup -->
+        <test-method is-config="true" signature="Login()[pri:0, instance:DWS_Assignment.Manohar_03@70325e14]" started-at="2025-07-10T11:34:20 IST" name="Login" finished-at="2025-07-10T11:34:22 IST" duration-ms="1850" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Login Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="addProduct()[pri:1, instance:DWS_Assignment.Manohar_03@70325e14]" started-at="2025-07-10T11:34:22 IST" name="addProduct" finished-at="2025-07-10T11:34:42 IST" duration-ms="19427" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Product ordered successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- addProduct -->
+        <test-method is-config="true" signature="Logout()[pri:0, instance:DWS_Assignment.Manohar_03@70325e14]" started-at="2025-07-10T11:34:42 IST" name="Logout" finished-at="2025-07-10T11:34:44 IST" duration-ms="2528" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logout Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method is-config="true" signature="Login()[pri:0, instance:DWS_Assignment.Manohar_03@70325e14]" started-at="2025-07-10T11:34:44 IST" name="Login" finished-at="2025-07-10T11:34:48 IST" duration-ms="3362" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Login Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="updateProduct()[pri:1, instance:DWS_Assignment.Manohar_03@70325e14]" started-at="2025-07-10T11:34:48 IST" name="updateProduct" finished-at="2025-07-10T11:34:48 IST" depends-on-methods="DWS_Assignment.Manohar_03.addProduct" duration-ms="2" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[updateProduct]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- updateProduct -->
+        <test-method is-config="true" signature="Logout()[pri:0, instance:DWS_Assignment.Manohar_03@70325e14]" started-at="2025-07-10T11:34:48 IST" name="Logout" finished-at="2025-07-10T11:34:49 IST" duration-ms="1165" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logout Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method is-config="true" signature="Login()[pri:0, instance:DWS_Assignment.Manohar_03@70325e14]" started-at="2025-07-10T11:34:49 IST" name="Login" finished-at="2025-07-10T11:34:52 IST" duration-ms="3200" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Login Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="deleteProduct()[pri:2, instance:DWS_Assignment.Manohar_03@70325e14]" started-at="2025-07-10T11:34:52 IST" name="deleteProduct" finished-at="2025-07-10T11:34:52 IST" depends-on-methods="DWS_Assignment.Manohar_03.updateProduct" duration-ms="14" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[deleteProduct]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- deleteProduct -->
+        <test-method is-config="true" signature="Logout()[pri:0, instance:DWS_Assignment.Manohar_03@70325e14]" started-at="2025-07-10T11:34:52 IST" name="Logout" finished-at="2025-07-10T11:34:53 IST" duration-ms="1249" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logout Done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method is-config="true" signature="BrowserTerminate()[pri:0, instance:DWS_Assignment.Manohar_03@70325e14]" started-at="2025-07-10T11:34:53 IST" name="BrowserTerminate" finished-at="2025-07-10T11:34:54 IST" duration-ms="382" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[BrowserTerminate]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- BrowserTerminate -->
+      </class> <!-- DWS_Assignment.Manohar_03 -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
